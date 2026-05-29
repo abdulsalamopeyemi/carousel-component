@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.carousel {
+  max-width: 100rem;
+  margin: 5rem auto;
+  position: relative;
+  overflow: hidden;
+  height: 50rem;
+}
+
+.slide {
+  position: absolute;
+
+  max-width: 100%;
+  max-height: 100%;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 1s;
+}
+
+.slide > img {
+  max-width: 100%;
+  max-height: 100%;
+}
+.btn {
+  position: absolute;
+  top: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  min-width: 5rem;
+  cursor: pointer;
+  min-height: 5rem;
+  border-radius: 50%;
+  font-size: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-left {
+  left: 0;
+  transform: translate(50%, -50%);
+}
+
+.btn-right {
+  right: 0;
+  transform: translate(-50%, -50%);
+}
+
+.dots {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+}
+
+.dots__dot {
+  padding: 1rem;
+  border-radius: 50%;
+  cursor: pointer ;
+}
